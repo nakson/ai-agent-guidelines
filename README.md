@@ -15,6 +15,7 @@
 |------|------|----------------|
 | 任意任务 | `ai/constitution.md`（扫一眼） | — |
 | 写/改技术文档、开篇、一页纸 | `ai/tech-writing.md` | — |
+| 写/改对外接口、联调、客户对接说明 | `ai/tech-writing.md`（§10 措辞、§11 接口契约表） | 业务仓术语 / 禁词表 |
 | 写/改业务代码、接口、重构 | `ai/coding.md` | 对口 `ai/pitfalls/*` |
 | 动 Tabs / effect 依赖 / 页签回调 | `ai/pitfalls/react-effect-tabs.md` | `ai/coding.md` |
 | 改 UI 文案 / i18n | `ai/pitfalls/i18n-csv-only.md` | 业务仓 i18n 路径规则 |
